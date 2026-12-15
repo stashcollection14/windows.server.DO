@@ -26,7 +26,7 @@ After the installer is complete, run QEMU to start Windows Server. Replace xx wi
 
 ```bash
 qemu-system-x86_64 \
--m 4G \
+-m 5G \
 -cpu host \
 -enable-kvm \
 -boot order=d \
