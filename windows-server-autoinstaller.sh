@@ -33,7 +33,7 @@ case $choice in
     2)
         # Windows 11 Ghost Spectre
         img_file="windows11gs.img"
-        iso_link="https://go.microsoft.com/fwlink/p/?LinkID=2195167&clcid=0x409&culture=en-us&country=US"
+        iso_link="https://vikingfile.com/d/ZMyU638zlq/WIN11.26H2.X64.U6-3.%28WPE%29.EN-US.ISO"
         iso_file="windows11gs.iso"
         ;;
     *)
