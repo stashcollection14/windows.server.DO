@@ -12,8 +12,7 @@ display_menu() {
 apt update && apt upgrade -y
 
 # Install QEMU and its utilities
-apt install qemu-utils -y
-apt install qemu-system-x86 -y
+apt install qemu-utils qemu-system-x86 -y
 
 echo "QEMU installation completed successfully."
 
