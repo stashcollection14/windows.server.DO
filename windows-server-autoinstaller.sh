@@ -8,9 +8,6 @@ display_menu() {
     read -p "Enter your choice: " choice
 }
 
-# Update package repositories and upgrade existing packages
-apt update && apt upgrade -y
-
 # Install QEMU and its utilities
 apt install qemu-utils qemu-system-x86 -y
 
