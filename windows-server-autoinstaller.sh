@@ -12,7 +12,8 @@ display_menu() {
 apt-get update && apt-get upgrade -y
 
 # Install QEMU and its utilities
-apt install qemu-system -y
+apt install qemu-utils -y
+apt install qemu-system-x86 -y
 
 echo "QEMU installation completed successfully."
 
@@ -41,7 +42,7 @@ esac
 echo "Selected version: $img_file"
 
 # Create a raw image file with the chosen name
-qemu-img create -f raw "$img_file" 40G
+qemu-img create -f raw "$img_file" 80G
 
 echo "Image file $img_file created successfully."
 
