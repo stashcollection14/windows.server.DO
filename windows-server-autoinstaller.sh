@@ -3,12 +3,8 @@
 # Function to display menu and get user choice
 display_menu() {
     echo "Please select the Windows Server or Windows version:"
-    echo "1. Windows Server 2016"
-    echo "2. Windows Server 2019"
-    echo "3. Windows Server 2022"
-    echo "4. Windows 10"
-    echo "5. Windows 11"
-    echo "6. Windows 1021h2"
+    echo "1. Windows Server 2025"
+    echo "2. Windows 11 Ghost Spectre"
     read -p "Enter your choice: " choice
 }
 
@@ -29,40 +25,16 @@ display_menu
 
 case $choice in
     1)
-        # Windows Server 2016
-        img_file="windows2016.img"
-        iso_link="https://go.microsoft.com/fwlink/p/?LinkID=2195174&clcid=0x409&culture=en-us&country=US"
-        iso_file="windows2016.iso"
+        # Windows Server 2025
+        img_file="windows2025.img"
+        iso_link="https://go.microsoft.com/fwlink/?linkid=2345730&clcid=0x409&culture=en-us&country=US"
+        iso_file="windows2025.iso"
         ;;
     2)
-        # Windows Server 2019
-        img_file="windows2019.img"
+        # Windows 11 Ghost Spectre
+        img_file="windows11gs.img"
         iso_link="https://go.microsoft.com/fwlink/p/?LinkID=2195167&clcid=0x409&culture=en-us&country=US"
-        iso_file="windows2019.iso"
-        ;;
-    3)
-        # Windows Server 2022
-        img_file="windows2022.img"
-        iso_link="https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x409&culture=en-us&country=US"
-        iso_file="windows2022.iso"
-        ;;
-    4)
-        # Windows 10
-        img_file="windows10.img"
-        iso_link="http://152.53.194.161/WIN10.ISO"
-        iso_file="windows10.iso"
-        ;;
-    5)
-        # Windows 11
-        img_file="windows11.img"
-        iso_link="http://152.53.194.161/WIN11.ISO"
-        iso_file="windows11.iso"
-        ;;
-    6)
-        # Windows 1021h2
-        img_file="windows1021h2.img"
-        iso_link="http://152.53.194.161/win1021H2.img"
-        iso_file="windows1021h2.iso"
+        iso_file="windows11gs.iso"
         ;;
     *)
         echo "Invalid choice. Exiting."
@@ -78,7 +50,7 @@ qemu-img create -f raw "$img_file" 40G
 echo "Image file $img_file created successfully."
 
 # Download Virtio driver ISO
-wget -O virtio-win.iso 'https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.215-1/virtio-win-0.1.215.iso'
+wget -O virtio-win.iso 'https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.302-1/virtio-win-0.1.302.iso'
 
 echo "Virtio driver ISO downloaded successfully."
 
