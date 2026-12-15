@@ -9,7 +9,7 @@ display_menu() {
 }
 
 # Update package repositories and upgrade existing packages
-apt-get update && apt-get upgrade -y
+apt update && apt upgrade -y
 
 # Install QEMU and its utilities
 apt install qemu-utils -y
